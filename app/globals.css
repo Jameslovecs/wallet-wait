@@ -43,3 +43,27 @@ aside p{margin:12px 0}
 footer{text-align:center;margin-top:18px}
 @media(max-width:540px){header{padding:18px 5%;gap:12px}#language{padding-left:12px}#home{font-size:21px}main{margin-top:10px}section p{font-size:14px;max-width:220px}label,h3{font-size:14px;margin-top:17px}.row{gap:7px}.row button,.row a{font-size:14px}.box{padding:10px 7px;gap:2px}.categories svg{height:30px}}
 select{flex:0 0 62px}input{flex:1} @media(max-width:360px){.box{font-size:17px}select{font-size:13px;flex-basis:55px}h1{font-size:38px}}
+header{max-width:850px}
+main{max-width:550px}
+h1{font-size:clamp(37px,7vw,64px)}
+section{margin-bottom:4px}
+section p{max-width:295px}
+.primary{margin:12px 0 20px}
+nav{display:flex;gap:25px;margin:12px 0 18px;border-bottom:1px solid var(--line)}
+nav button{padding:9px 0;color:#60675b}
+nav .active{font-weight:bold;color:var(--green);border-bottom:3px solid}
+aside{margin:0 0 18px;overflow-wrap:anywhere}
+aside h2{font-size:28px;line-height:1.2}
+aside p{white-space:pre-wrap}
+aside .row button{font-size:19px;font-weight:600;padding:9px 0}
+.between,footer{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.between{color:var(--green);font-weight:600}
+footer{border-top:1px solid var(--line);padding-top:14px;font-size:14px}
+footer a,footer button{color:var(--green);text-decoration:underline}
+footer button:last-child{margin-left:auto}
+.caption{display:flex;justify-content:space-between;font-size:14px;color:#65695d;margin-top:6px}
+form input,textarea,form select{width:100%;display:block;background:white;padding:12px;border-radius:10px;border:1px solid var(--line);font:inherit;outline-offset:2px}
+form input:focus,textarea:focus{outline:2px solid var(--green)}
+form select{flex:0 0 92px;font-size:16px}
+form small{text-align:left}
+@media(max-width:480px){aside{padding:16px}section p{max-width:210px}aside h2{font-size:25px}}
